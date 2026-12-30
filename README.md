@@ -22,3 +22,7 @@ in the AVADO admin UI.
 0.0.1 ran the untagged `prom/prometheus` image (Prometheus 2.x). 0.0.2 pins Prometheus
 v3.14.0, which opens the existing 2.x data directory as is (the TSDB format is unchanged
 between 2.x and 3.x). Going back to 2.x afterwards requires Prometheus 2.55 or newer.
+
+## Licence
+
+AVADO's own code in this repository is licensed under the [GNU General Public License v3.0](LICENSE). Programs and files from other projects that are used or packaged here keep their own licences.
